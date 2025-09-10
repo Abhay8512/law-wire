@@ -25,8 +25,8 @@ import { Input } from "@/components/ui/input"
 import { Badge } from "@/components/ui/badge"
 import { InfiniteScrollMarquee } from "@/components/infinite-scroll-marquee"
 import { NewsletterSubscription } from "@/components/newsletter-subscription"
-import { VideoSection } from "@/components/video-section"
-import { VideoWidget } from "@/components/video-widget"
+// import { VideoSection } from "@/components/video-section"
+// import { VideoWidget } from "@/components/video-widget"
 import { useState, useEffect } from "react"
 
 export default function LawWireHomePage() {
@@ -423,7 +423,7 @@ export default function LawWireHomePage() {
             </div>
 
             {/* Video Section */}
-            <VideoSection className="mt-12 md:mt-16" />
+            {/* <VideoSection className="mt-12 md:mt-16" /> */}
           </div>
 
           {/* Right Sidebar */}
@@ -569,7 +569,7 @@ export default function LawWireHomePage() {
             </div>
 
             {/* Featured Videos Widget */}
-            <VideoWidget title="Legal Video Updates" />
+            {/* <VideoWidget title="Legal Video Updates" /> */}
 
             {/* Enhanced Newsletter Signup */}
             <NewsletterSubscription />
